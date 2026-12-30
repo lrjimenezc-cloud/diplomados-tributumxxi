@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diplomados 2027 · TributumXXI · Certificados por la UCV</title>
+<meta name="description" content="Diplomados 2027 en Gestión Tributaria, Finanzas Estratégicas y Analítica de Negocios con Power BI, Excel e IA. Presenciales en Chacao, Caracas. Certificados por la UCV. Inicio: 23 de enero.">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diplomados 2027 · TributumXXI">
+<meta property="og:description" content="La reforma tributaria ya llegó. Actualízate con los Diplomados 2027 certificados por la UCV. Inicio: 23 de enero.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy2:#23354E;--ink:#0A1628;--gold:#E9A23B;--gold2:#F6C36B;--te:#2EC4B6;--pu:#8B5CF6;--wa:#25D366;--cream:#F6F1E7;--muted:#94A3B8;--line:rgba(255,255,255,.10);--r:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--navy);color:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.h{font-weight:900;line-height:1.04;letter-spacing:-.02em}
+.g{color:var(--gold)}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(233,162,59,.14);border:1px solid rgba(233,162,59,.45);color:var(--gold2);font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:1rem;padding:15px 26px;border-radius:14px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 10px 30px rgba(233,162,59,.35)}
+.btn-ghost{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);color:#fff}
+.btn-wa{background:var(--wa);color:#06301A;box-shadow:0 10px 30px rgba(37,211,102,.3)}
+section{position:relative;padding:96px 0}
+.sec-head{max-width:760px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(2rem,4.2vw,3.1rem);margin-top:14px}
+.sec-head p{color:#CBD5E1;font-size:1.08rem;margin-top:14px}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.28;pointer-events:none;z-index:0}
+.rel{position:relative;z-index:1}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s,box-shadow .25s}
+header.solid{background:rgba(11,31,58,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav img{height:44px}
+.nav ul{display:flex;gap:22px;list-style:none;font-weight:700;font-size:.9rem;white-space:nowrap}
+.nav ul a{opacity:.85}.nav ul a:hover{opacity:1;color:var(--gold)}
+.nav .btn{padding:11px 18px;font-size:.9rem;white-space:nowrap}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+/* hero */
+.hero{padding:150px 0 90px;background:radial-gradient(ellipse at 15% 0%,#2a3f5e 0%,var(--navy) 55%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);margin-top:20px}
+.hero p.lead{font-size:1.2rem;color:#D6DEE9;margin-top:22px;max-width:620px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tag{font-weight:800;font-size:.82rem;letter-spacing:.08em;padding:8px 14px;border-radius:10px}
+.hero-card{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:28px;padding:30px;backdrop-filter:blur(6px)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.count div{background:rgba(11,31,58,.65);border:1px solid var(--line);border-radius:16px;padding:14px 6px;text-align:center}
+.count b{display:block;font-size:2.1rem;font-weight:900;color:var(--gold);line-height:1}
+.count span{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.ucv{display:flex;align-items:center;gap:14px;background:#fff;color:var(--navy);border-radius:16px;padding:10px 16px;margin-top:22px}
+.ucv img{height:58px}
+.ucv b{font-size:1rem;line-height:1.2}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.stat{border-left:3px solid var(--gold);padding:4px 0 4px 18px}
+.stat b{font-size:2.2rem;font-weight:900;display:block;line-height:1.05}
+.stat span{color:#CBD5E1;font-weight:600;font-size:.95rem}
+/* reforma */
+.reforma{background:var(--ink)}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rcard{background:var(--navy2);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .2s,border-color .2s}
+.rcard:hover{transform:translateY(-4px);border-color:rgba(233,162,59,.5)}
+.rcard .ico{font-size:2rem}
+.rcard h3{font-size:1.12rem;font-weight:800;margin:12px 0 8px}
+.rcard p{color:#B8C4D4;font-size:.95rem}
+.note{margin-top:22px;color:var(--muted);font-size:.88rem}
+/* quiz */
+.quiz{background:var(--cream);color:#111418}
+.quiz .chip{background:#111418;color:var(--cream);border-color:#111418}
+.quiz .sec-head p{color:#4B5563}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.qbtn{position:relative;text-align:left;border:0;cursor:pointer;border-radius:28px;padding:28px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;font-family:inherit;transition:transform .2s,box-shadow .2s;overflow:hidden}
+.qbtn:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.qbtn .L{font-size:7rem;font-weight:900;line-height:.8}
+.qbtn .E{position:absolute;right:22px;top:22px;font-size:3.4rem}
+.qbtn .T{font-size:1.45rem;font-weight:900;line-height:1.15}
+.qbtn .go{margin-top:14px;font-weight:800;font-size:.9rem;opacity:.8}
+.qA{background:var(--gold);color:#111418}.qB{background:var(--te);color:#111418}.qC{background:var(--pu);color:#fff}
+.qresult{display:none;margin-top:28px;background:#111418;color:#fff;border-radius:24px;padding:26px 30px;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.qresult.show{display:flex;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* diplomados */
+.dgrid{display:grid;gap:34px}
+.dcard{display:grid;grid-template-columns:1.05fr 1fr;background:var(--navy2);border:1px solid var(--line);border-radius:30px;overflow:hidden;scroll-margin-top:100px}
+.dcard.hl{box-shadow:0 0 0 3px var(--c),0 30px 80px rgba(0,0,0,.4)}
+.dmedia{position:relative;background:var(--navy);display:flex;flex-direction:column}
+.dhero{position:relative;min-height:250px;padding:30px;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,color-mix(in srgb,var(--c) 55%,transparent) 0%,transparent 60%),linear-gradient(160deg,#1b2e4a,var(--navy));border-left:10px solid var(--c)}.dhero .dl{position:absolute;right:-6px;bottom:-40px;font-size:15rem;font-weight:900;line-height:1;color:var(--c);opacity:.16}.dhero .di{position:absolute;right:28px;top:22px;font-size:4.2rem;font-weight:900;color:var(--c);line-height:1}.dhero .dk{font-weight:900;font-size:.78rem;letter-spacing:.2em;color:var(--c)}.dhero .dn{font-weight:900;font-size:1.9rem;line-height:1.08;margin-top:10px;max-width:80%;letter-spacing:-.01em}.dhero .dt{display:inline-block;margin-top:16px;font-weight:800;font-size:.8rem;letter-spacing:.06em;background:var(--c);color:var(--ink);padding:7px 12px;border-radius:9px}
+.dmeta{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:auto}
+.dmeta div{background:var(--navy2);padding:16px 18px}
+.dmeta b{display:block;font-size:1.35rem;font-weight:900;color:var(--c)}
+.dmeta span{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.dbody{padding:34px 34px 30px;border-top:6px solid var(--c)}
+.dbody .k{font-weight:900;font-size:.78rem;letter-spacing:.16em;color:var(--c);text-transform:uppercase}
+.dbody h3{font-size:1.75rem;margin:8px 0 6px}
+.dbody .sub{color:#CBD5E1;font-weight:600}
+.lst{list-style:none;margin:16px 0 4px;display:grid;gap:10px}
+.lst li{display:flex;gap:12px;font-size:.97rem;color:#E2E8F0}
+.lst li:before{content:"";flex:0 0 22px;height:22px;border-radius:7px;margin-top:2px;background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.dtabs{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.dtabs button{font-family:inherit;font-weight:800;font-size:.85rem;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:#CBD5E1;cursor:pointer}
+.dtabs button.on{background:var(--c);color:var(--ink);border-color:var(--c)}
+.dpane{display:none;margin-top:6px}.dpane.on{display:block}
+.mods{list-style:none;counter-reset:m;margin-top:14px;display:grid;gap:8px}
+.mods li{counter-increment:m;background:rgba(11,31,58,.55);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 56px;position:relative;font-size:.93rem;color:#CBD5E1}
+.mods li:before{content:counter(m);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:9px;background:var(--c);color:var(--ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.mods li b{display:block;color:#fff;font-size:.98rem}
+.dact{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.dact .btn{padding:13px 20px;font-size:.93rem}
+.btn-c{background:var(--c);color:var(--ink)}
+/* horarios */
+.hor{background:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{position:relative;background:var(--navy2);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:26px;padding:28px 26px;display:flex;flex-direction:column}
+.pcard .pk{font-weight:900;font-size:.75rem;letter-spacing:.16em;color:var(--c);text-transform:uppercase}
+.pcard h3{font-size:1.2rem;font-weight:900;line-height:1.2;margin:8px 0 18px;min-height:2.9em}
+.pc{background:rgba(11,31,58,.6);border:1px solid var(--line);border-radius:18px;padding:18px}
+.pc .lb{font-size:.72rem;font-weight:800;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.pc .big{font-size:3rem;font-weight:900;line-height:1;color:var(--c);margin-top:6px}
+.pc .big small{font-size:1rem;color:#CBD5E1;font-weight:700;margin-left:6px}
+.save{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:800;background:rgba(37,211,102,.15);color:#6EE7A8;padding:5px 10px;border-radius:8px}
+.fin{margin-top:12px}
+.fin .row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.12);font-size:.92rem;color:#CBD5E1}
+.fin .row b{color:#fff;font-size:1rem}
+.fin .tot{display:flex;justify-content:space-between;padding-top:10px;margin-top:2px;border-top:2px solid var(--c);font-weight:900}
+.pcard .btn{margin-top:20px}
+.pnote{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.pnote div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:.92rem;color:#CBD5E1}
+.pnote b{color:var(--gold);display:block;margin-bottom:4px}
+.switch{display:inline-flex;background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:26px}
+.switch button{font-family:inherit;font-weight:800;font-size:.95rem;border:0;background:transparent;color:#CBD5E1;padding:11px 20px;border-radius:10px;cursor:pointer}
+.switch button.on{background:var(--gold);color:var(--navy)}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--navy2);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.tbl th,.tbl td{text-align:left;padding:18px 20px;border-bottom:1px solid var(--line)}
+.tbl th{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tbl tr:last-child td{border-bottom:0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:10px;vertical-align:middle}
+/* compare */
+.cmp td:not(:first-child),.cmp th:not(:first-child){text-align:center}
+.yes{color:var(--wa);font-weight:900}
+/* why */
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wcard{background:linear-gradient(170deg,var(--navy2),var(--navy));border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.wcard .ico{width:54px;height:54px;border-radius:16px;background:rgba(233,162,59,.15);display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+.wcard h3{font-size:1.1rem;font-weight:800;margin:16px 0 8px}
+.wcard p{color:#B8C4D4;font-size:.95rem}
+/* facilitador */
+.fac{background:radial-gradient(ellipse at 80% 30%,#2a3f5e 0%,var(--ink) 65%);overflow:hidden}
+.fgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.fphoto{position:relative}
+.fphoto:before{content:"";position:absolute;inset:12% 6% 0 6%;border-radius:50% 50% 30px 30px;background:radial-gradient(circle at 50% 35%,rgba(233,162,59,.5),rgba(233,162,59,0) 70%)}
+.fphoto img{position:relative;width:100%;max-width:480px;margin:0 auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+.fbody h2{font-size:clamp(2rem,4vw,3rem);margin-top:14px}
+.fbody p{color:#CBD5E1;font-size:1.06rem;margin-top:16px}
+.badges{display:flex;flex-wrap:wrap;gap:12px;background:#fff;border-radius:18px;padding:14px 18px;margin-top:26px;width:max-content;max-width:100%}
+.badges img{height:62px}
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.cred div{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700;font-size:.93rem}
+.cred b{color:var(--gold)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:var(--navy2);border:1px solid var(--line);border-radius:var(--r);padding:70px 28px 28px;counter-increment:s;position:relative}
+.step:before{content:counter(s);position:absolute;left:26px;top:10px;font-size:3.2rem;font-weight:900;color:rgba(233,162,59,.22)}
+.step h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+.step p{color:#B8C4D4}
+/* faq */
+.faq{background:var(--ink)}
+.qa{border:1px solid var(--line);background:var(--navy2);border-radius:18px;margin-bottom:12px;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;color:#fff;font-family:inherit;font-weight:800;font-size:1.05rem;padding:20px 56px 20px 22px;cursor:pointer;position:relative}
+.qa button:after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.6rem;color:var(--gold);transition:transform .2s}
+.qa.open button:after{transform:translateY(-50%) rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:#CBD5E1}
+.qa .ans div{padding:0 22px 20px}
+/* cta */
+.cta{background:linear-gradient(120deg,#E9A23B 0%,#F2B65A 100%);color:var(--navy);padding:80px 0;overflow:hidden}
+.cta h2{font-size:clamp(2rem,4.5vw,3.4rem)}
+.cta p{font-size:1.15rem;font-weight:600;margin-top:14px;max-width:640px}
+.cta .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn-dark{background:var(--navy);color:#fff}
+footer{background:#071428;padding:56px 0 30px;color:#B8C4D4;font-size:.95rem}
+.fgrid2{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+footer img{height:54px;margin-bottom:14px}
+footer h4{color:#fff;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:.82rem;color:#64748B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:34px;height:34px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:1140px){.nav ul{gap:16px;font-size:.85rem}}
+@media (max-width:980px){
+.nav ul,.nav .btn{display:none}.burger{display:block}
+.nav.open ul{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:20px 4vw;gap:16px;border-bottom:1px solid var(--line)}
+.hero-grid,.dcard,.fgrid{grid-template-columns:1fr}
+.rgrid,.wgrid{grid-template-columns:1fr 1fr}
+.pgrid,.pnote{grid-template-columns:1fr}
+.pcard h3{min-height:0}
+.stats{grid-template-columns:1fr 1fr}
+.qgrid,.steps{grid-template-columns:1fr}
+.qbtn{min-height:210px}
+.fgrid2{grid-template-columns:1fr}
+.tbl-wrap{overflow-x:auto}
+}
+@media (max-width:560px){
+section{padding:70px 0}
+.rgrid,.wgrid,.cred{grid-template-columns:1fr}
+.dbody{padding:26px 22px}
+.count b{font-size:1.6rem}
+.stat b{font-size:1.6rem}
+.dhero .dn{font-size:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+/* Ventana de inscripción */
+.insd{position:fixed;inset:0;margin:auto;height:fit-content;overflow:auto;border:0;padding:0;border-radius:24px;max-width:min(560px,calc(100vw - 24px));width:100%;background:#fff;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45);max-height:calc(100vh - 24px)}
+.insd::backdrop{background:rgba(5,12,26,.72);backdrop-filter:blur(3px)}
+.insd .ihead{background:var(--navy);color:#fff;padding:22px 56px 20px 24px;position:relative}
+.insd .ihead small{display:block;color:var(--gold2);font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.insd .ihead h3{font-size:1.15rem;line-height:1.3;margin:0}
+.insd .ihead .imeta{color:#CBD5E1;font-size:.88rem;margin-top:6px}
+.insd .ix{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+.insd .ix:hover{background:rgba(255,255,255,.22)}
+.insd .ibody{padding:20px 20px 22px;display:grid;gap:14px}
+.insd .istep{border:1px solid #E2E8F0;border-radius:18px;padding:18px}
+.insd .inum{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.25rem;margin-bottom:10px}
+.insd .istep h4{font-size:1.1rem;margin:0 0 4px;color:var(--ink)}
+.insd .istep p{color:#475569;font-size:.95rem;margin:0}
+.insd .ibank{border:1.5px dashed #CBD5E1;border-radius:14px;padding:14px;margin:12px 0;background:#F8FAFC}
+.insd .ibank .bn{font-size:.92rem;color:#334155}
+.insd .iacc{display:inline-block;white-space:nowrap;font-size:clamp(.92rem,4.2vw,1.05rem);background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:8px 12px;font-weight:900;letter-spacing:.02em;margin:8px 0;color:var(--ink);font-variant-numeric:tabular-nums}
+.insd .icopy{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:9px 14px;font-weight:800;font-family:inherit;font-size:.88rem;cursor:pointer}
+.insd .icopy.ok{background:#21A366}
+.insd .iholder{font-size:.88rem;color:#475569;margin-top:8px}
+.insd .ialt{display:inline-flex;align-items:center;gap:8px;border:2px solid #CBD5E1;border-radius:14px;padding:11px 16px;font-weight:800;color:var(--ink);font-size:.95rem;text-decoration:none}
+.insd .ialt:hover{border-color:var(--wa)}
+.insd .ialt svg{width:20px;height:20px}
+.insd .iform{width:100%;margin-top:12px}
+.insd .inote{font-size:.82rem;color:#64748B;text-align:center}
+</style>
+</head>
+<body>
+<header id="top">
+<nav class="wrap nav" id="nav">
+<a href="#inicio" aria-label="TributumXXI inicio"><img src="/assets/logo.avif" alt="TributumXXI · Asesoría Fiscal & Educación"></a>
+<ul>
+<li><a href="#reforma">Reforma 2027</a></li>
+<li><a href="#cual">¿Cuál eres?</a></li>
+<li><a href="#diplomados">Diplomados</a></li>
+<li><a href="#horarios">Horarios</a></li>
+<li><a href="#inversion">Inversión</a></li>
+<li><a href="#facilitador">Facilitador</a></li>
+<li><a href="#faq">Preguntas</a></li>
+</ul>
+<a class="btn btn-gold" href="#" data-wa="Hola, quiero reservar mi cupo en los Diplomados 2027 de TributumXXI.">Reserva tu cupo</a>
+<button class="burger" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</nav>
+</header>
+<!-- HERO -->
+<section class="hero" id="inicio">
+<div class="blob" style="width:560px;height:560px;right:-160px;top:-120px;background:#E9A23B"></div>
+<div class="blob" style="width:420px;height:420px;left:-180px;bottom:-160px;background:#8B5CF6"></div>
+<div class="wrap rel">
+<div class="hero-grid">
+<div>
+<span class="chip">Diplomados 2027 · Inicio 23 de enero</span>
+<h1 class="h">La reforma tributaria ya llegó.<br><span class="g">¿Tu perfil está listo?</span></h1>
+<p class="lead">Tres diplomados presenciales, certificados por la UCV, con módulos nuevos sobre la reforma 2027, la facturación digital y la inteligencia artificial aplicada a tu trabajo.</p>
+<div class="ctas">
+<a class="btn btn-gold" href="#cual">Descubre tu diplomado →</a>
+<a class="btn btn-ghost" href="#diplomados">Ver los programas</a>
+</div>
+<div class="tags">
+<span class="tag" style="background:#E9A23B;color:#0B1F3A">TRIBUTARIA</span>
+<span class="tag" style="background:#2EC4B6;color:#0B1F3A">FINANZAS</span>
+<span class="tag" style="background:#8B5CF6;color:#fff">ANALÍTICA + IA</span>
+</div>
+</div>
+<div class="hero-card">
+<div style="font-weight:800;letter-spacing:.14em;font-size:.78rem;color:var(--muted)">ARRANCAMOS EN</div>
+<div class="count" id="count">
+<div><b id="cd-d">--</b><span>días</span></div><div><b id="cd-h">--</b><span>horas</span></div><div><b id="cd-m">--</b><span>min</span></div><div><b id="cd-s">--</b><span>seg</span></div>
+</div>
+<div style="margin-top:18px;font-weight:700;color:#D6DEE9">Sábado 23 de enero de 2027 · 8:30 a. m.<br><span style="color:var(--muted);font-weight:600">Torre La Primera, Chacao, Caracas</span></div>
+<div class="ucv"><img src="/assets/ucv.avif" alt="Sello de la Universidad Central de Venezuela"><b>Certificados por la<br>Universidad Central de Venezuela</b></div>
+<a class="btn btn-wa" style="width:100%;margin-top:16px" href="#" data-wa="Hola, quiero información de los Diplomados 2027.">Escríbenos por WhatsApp</a>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b>3</b><span>diplomados con módulos 2027</span></div>
+<div class="stat"><b>256 h</b><span>académicas de formación</span></div>
+<div class="stat"><b>+20 años</b><span>de experiencia en el SENIAT</span></div>
+<div class="stat"><b>2 horarios</b><span>sábados o noches entre semana</span></div>
+</div>
+</div>
+</section>
+<!-- REFORMA -->
+<section class="reforma" id="reforma">
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Lo que cambia en 2027</span>
+<h2 class="h">Venezuela estrena reglas. <span class="g">El que se prepara, gana.</span></h2>
+<p>Estos son los cambios que ya están sobre la mesa y que trabajamos, módulo por módulo, en los diplomados.</p>
+</div>
+<div class="rgrid">
+<div class="rcard reveal"><div class="ico">⚖️</div><h3>5 proyectos de ley</h3><p>Código Orgánico Tributario, ISLR, IVA, amnistía tributaria y juegos de envite en línea, presentados el 9 de diciembre de 2026.</p></div>
+<div class="rcard reveal"><div class="ico">💶</div><h3>Unidad tributaria en divisas</h3><p>La propuesta ata la UT al tipo de cambio oficial de la moneda de mayor valor. Hoy, el euro.</p></div>
+<div class="rcard reveal"><div class="ico">🧾</div><h3>Facturación digital</h3><p>Obligatoria desde el 19 de abril de 2027 por la Providencia SNAT/2026/00093. La máquina fiscal deja de ser obligatoria.</p></div>
+<div class="rcard reveal"><div class="ico">🔎</div><h3>Cruce SENIAT–Sudeban</h3><p>Depósitos, puntos de venta y facturación frente a lo declarado. La fiscalización ahora es digital.</p></div>
+</div>
+<p class="note">Los proyectos de ley pueden cambiar durante su discusión. Si alguno se publica en Gaceta Oficial durante el diplomado, lo incorporamos al módulo correspondiente.</p>
+</div>
+</section>
+<!-- QUIZ -->
+<section class="quiz" id="cual">
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Test de 5 segundos</span>
+<h2 class="h">¿Cuál eres tú?</h2>
+<p>Elige la frase que más te describe y te mostramos el diplomado hecho para ti.</p>
+</div>
+<div class="qgrid">
+<button class="qbtn qA reveal" data-pick="trib"><span class="E">🧾</span><span class="L">A</span><span><span class="T">Te quita el sueño el SENIAT y la reforma</span><span class="go" style="display:block">Ver mi diplomado →</span></span></button>
+<button class="qbtn qB reveal" data-pick="fin"><span class="E">💸</span><span class="L">B</span><span><span class="T">Vendes, pero nunca sabes dónde está la caja</span><span class="go" style="display:block">Ver mi diplomado →</span></span></button>
+<button class="qbtn qC reveal" data-pick="ana"><span class="E">📊</span><span class="L">C</span><span><span class="T">Vives copiando y pegando en Excel</span><span class="go" style="display:block">Ver mi diplomado →</span></span></button>
+</div>
+<div class="qresult" id="qresult"><div><div style="font-weight:800;letter-spacing:.14em;font-size:.78rem;color:#94A3B8">TU DIPLOMADO ES</div><div class="h" style="font-size:1.7rem;margin-top:6px" id="qname"></div></div><a class="btn btn-gold" id="qgo" href="#diplomados">Ver el programa →</a></div>
+</div>
+</section>
+<!-- DIPLOMADOS -->
+<section id="diplomados">
+<div class="blob" style="width:520px;height:520px;left:-220px;top:20%;background:#2EC4B6"></div>
+<div class="wrap rel">
+<div class="sec-head reveal">
+<span class="chip">Programas 2027</span>
+<h2 class="h">Tres diplomados. <span class="g">Un mismo objetivo:</span> que lo apliques el lunes.</h2>
+<p>100 % prácticos, con casos venezolanos, plantillas y tableros que te llevas listos para tu empresa.</p>
+</div>
+<div class="dgrid" id="dgrid"></div>
+</div>
+</section>
+<!-- HORARIOS -->
+<section class="hor" id="horarios">
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Calendario 2027</span>
+<h2 class="h">Elige cómo estudiar: <span class="g">sábados o noches</span></h2>
+<p>Todos los diplomados son presenciales en Torre La Primera, Campo Alegre, Chacao.</p>
+</div>
+<div class="switch reveal" role="tablist">
+<button class="on" data-h="sab">Sábados · 8:30 a. m. a 3:00 p. m.</button>
+<button data-h="noc">Noches · 5:30 a 8:30 p. m.</button>
+</div>
+<div class="tbl-wrap reveal">
+<table class="tbl">
+<thead><tr><th>Diplomado</th><th>Duración</th><th>Días</th><th>Fechas</th></tr></thead>
+<tbody id="hbody"></tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- INVERSION -->
+<section id="inversion">
+<div class="blob" style="width:480px;height:480px;right:-200px;top:10%;background:#E9A23B"></div>
+<div class="wrap rel">
+<div class="sec-head reveal">
+<span class="chip">Inversión 2027</span>
+<h2 class="h">Precios claros. <span class="g">Paga de contado o en cuotas.</span></h2>
+<p>Elige la forma de pago que mejor te acomode. Con el pago de contado ahorras $50.</p>
+</div>
+<div class="pgrid" id="pgrid"></div>
+<div class="pnote reveal">
+<div><b>🎓 Certificación UCV: $50</b>Gastos del diploma, firmas de las autoridades y acto de entrega. Se pagan aparte, al finalizar.</div>
+<div><b>💳 Formas de pago</b>Transferencia en bolívares a la tasa BCV del día, Zelle o Binance.</div>
+<div><b>📝 Cómo inscribirte</b>Toca «Inscribirme»: ahí están los datos de pago y la planilla de este diplomado.</div>
+</div>
+</div>
+</section>
+<!-- COMPARADOR -->
+<section id="comparar">
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Compara</span>
+<h2 class="h">¿Cuál te conviene? <span class="g">Míralo de un vistazo</span></h2>
+</div>
+<div class="tbl-wrap reveal">
+<table class="tbl cmp">
+<thead><tr><th></th><th><span class="dot" style="background:#E9A23B"></span>Tributaria</th><th><span class="dot" style="background:#2EC4B6"></span>Finanzas</th><th><span class="dot" style="background:#8B5CF6"></span>Analítica + IA</th></tr></thead>
+<tbody>
+<tr><td>Horas académicas</td><td>80</td><td>80</td><td>96</td></tr>
+<tr><td>Módulos</td><td>9</td><td>8</td><td>8</td></tr>
+<tr><td>Reforma tributaria 2027</td><td class="yes">●●●</td><td>●</td><td>●</td></tr>
+<tr><td>Flujo de caja, presupuesto y valoración</td><td>●</td><td class="yes">●●●</td><td>●●</td></tr>
+<tr><td>Excel, Power BI y automatización</td><td>●●</td><td>●●</td><td class="yes">●●●</td></tr>
+<tr><td>Inteligencia artificial aplicada</td><td>●●</td><td>●●</td><td class="yes">●●●</td></tr>
+<tr><td>Ideal para</td><td>Contadores, tributaristas y gerentes de impuestos</td><td>Gerentes, administradores y dueños de negocio</td><td>Analistas, contadores y gerentes que reportan</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- WHY -->
+<section class="reforma">
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Por qué TributumXXI</span>
+<h2 class="h">Aprende con quien conoce <span class="g">la norma desde adentro</span></h2>
+</div>
+<div class="wgrid">
+<div class="wcard reveal"><div class="ico">🎓</div><h3>Certificados por la UCV</h3><p>Respaldo académico de la Universidad Central de Venezuela.</p></div>
+<div class="wcard reveal"><div class="ico">🏛️</div><h3>Facilitadores expertos</h3><p>Ex funcionarios del SENIAT y profesores de la UCV, la UNIMET, el IESA y la ENAHP.</p></div>
+<div class="wcard reveal"><div class="ico">🛠️</div><h3>100 % práctico</h3><p>Casos venezolanos, plantillas en Excel, tableros en Power BI y papeles de trabajo listos.</p></div>
+<div class="wcard reveal"><div class="ico">🤖</div><h3>IA que sí funciona aquí</h3><p>Trabajamos con herramientas de inteligencia artificial a las que se accede desde Venezuela sin VPN.</p></div>
+</div>
+</div>
+</section>
+<!-- FACILITADOR -->
+<section class="fac" id="facilitador">
+<div class="wrap">
+<div class="fgrid">
+<div class="fphoto reveal"><img src="/assets/luis.avif" alt="Luis Jiménez, facilitador de TributumXXI" loading="lazy"></div>
+<div class="fbody reveal">
+<span class="chip">Tu facilitador</span>
+<h2 class="h">Luis Jiménez</h2>
+<p>Ex funcionario del SENIAT con más de 20 años de experiencia en distintos cargos gerenciales. Conoce cómo se aplican y se fiscalizan las normas desde adentro, y lo enseña con casos reales. Además, es consultor en Inteligencia de Negocios en España, Portugal y Venezuela.</p>
+<div class="cred">
+<div><b>Magíster</b> Internacional en Administración Tributaria y Financiera</div>
+<div><b>Magíster</b> en Derecho Tributario</div>
+<div><b>Docente</b> en la UCV, la UNIMET y la ENAHP</div>
+<div><b>Microsoft</b> Certified Trainer · Power BI Data Analyst</div>
+<div style="grid-column:1/-1"><b>Consultor</b> en Inteligencia de Negocios en España, Portugal y Venezuela</div>
+</div>
+<div class="badges"><img src="/assets/badges.avif" alt="Insignias Microsoft: Certified Trainer, Power BI Data Analyst, Excel Expert, Excel Associate y Azure Fundamentals" loading="lazy" style="height:70px;width:auto"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- PASOS -->
+<section>
+<div class="wrap">
+<div class="sec-head reveal">
+<span class="chip">Inscripción</span>
+<h2 class="h">Inscríbete en <span class="g">3 pasos</span></h2>
+</div>
+<div class="steps">
+<div class="step reveal"><h3>Elige tu diplomado y paga</h3><p>Toca «Inscribirme» en el diplomado: ahí están los datos de pago. Paga de contado o la inscripción de $250 del plan de financiamiento.</p></div>
+<div class="step reveal"><h3>Llena la planilla</h3><p>Completa tus datos en la planilla de tu diplomado y adjunta el comprobante de pago. Los grupos son pequeños para darte atención personalizada.</p></div>
+<div class="step reveal"><h3>Empieza el 23 de enero</h3><p>Llegas, aprendes y aplicas. Al aprobar, recibes tu certificado avalado por la UCV.</p></div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+<div class="wrap" style="max-width:880px">
+<div class="sec-head reveal">
+<span class="chip">Preguntas frecuentes</span>
+<h2 class="h">Todo lo que necesitas saber</h2>
+</div>
+<div id="faqlist"></div>
+</div>
+</section>
+<!-- CTA -->
+<section class="cta">
+<div class="blob" style="width:420px;height:420px;right:-100px;top:-120px;background:#fff;opacity:.35"></div>
+<div class="wrap rel">
+<h2 class="h">Los cupos son limitados.<br>Tu 2027 empieza el 23 de enero.</h2>
+<p>Escríbenos hoy, elige tu forma de pago y asegura tu puesto en la cohorte 2027.</p>
+<div class="ctas">
+<a class="btn btn-dark" href="#" data-wa="Hola, quiero reservar mi cupo en los Diplomados 2027 de TributumXXI.">Reservar por WhatsApp →</a>
+<a class="btn btn-ghost" style="color:#0B1F3A;border-color:rgba(11,31,58,.35)" href="tel:+584122799659">Llamar: 0412-279 9659</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div class="fgrid2">
+<div><img src="/assets/logo.avif" alt="TributumXXI"><p>Asesoría fiscal y educación ejecutiva en Venezuela. Formamos a los profesionales que la reforma 2027 necesita.</p></div>
+<div><h4>Contacto</h4><ul>
+<li><a href="#" data-wa="Hola, quiero información de los Diplomados 2027.">WhatsApp: +58 426 517 4398</a></li>
+<li><a href="tel:+582124164592">(0212) 416 4592</a> · <a href="tel:+584122799659">(0412) 279 9659</a></li>
+<li><a href="mailto:lperez@tributumxxi.com">lperez@tributumxxi.com</a></li>
+<li><a href="mailto:admin@tributumxxi.com">admin@tributumxxi.com</a></li>
+</ul></div>
+<div><h4>Síguenos</h4><ul>
+<li><a href="https://www.instagram.com/tributumxxi" target="_blank" rel="noopener">Instagram · @tributumxxi</a></li>
+<li><a href="https://www.facebook.com/tributumxxi" target="_blank" rel="noopener">Facebook · tributumxxi</a></li>
+<li><a href="https://x.com/tributum_xxi" target="_blank" rel="noopener">X · @tributum_xxi</a></li>
+<li><a href="https://www.tributumxxi.com" target="_blank" rel="noopener">www.tributumxxi.com</a></li>
+</ul></div>
+</div>
+<div class="copy"><span>© 2026 TributumXXI · Torre La Primera, piso 15, of. 8, Campo Alegre, Chacao, Caracas</span><span>Precios en USD. Pago en bolívares a la tasa BCV del día, Zelle o Binance.</span></div>
+</div>
+</footer>
+<a class="fab" href="#" data-wa="Hola, quiero información de los Diplomados 2027." aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3.2 29l6.8-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4 1.2 1.3-3.9-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.6 9.9 10.3 5.3 16 5.3S26.4 9.9 26.4 15.6 21.7 26.2 16 26.2zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></a>
+<dialog class="insd" id="insd" aria-labelledby="ins-t">
+<div class="ihead"><small>Inscripción en 2 pasos</small><h3 id="ins-t">Diplomado</h3><div class="imeta" id="ins-m"></div><button class="ix" type="button" data-close aria-label="Cerrar">×</button></div>
+<div class="ibody">
+<div class="istep"><div class="inum">1</div><h4>Realiza el pago</h4><p id="ins-amt">Transfiere el monto a nuestra cuenta:</p>
+<div class="ibank"><div class="bn">Banco Mercantil · Cuenta corriente</div>
+<div class="iacc" id="ins-acc">0105-0652-2516-5204-2326</div><br>
+<button class="icopy" type="button" id="ins-copy">Copiar</button>
+<div class="iholder">TBT XXI Asesores Gerenciales, C.A. · RIF J-40298029-9</div></div>
+<a class="ialt" id="ins-alt" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="#25D366" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3.2 29l6.8-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3z"/></svg>¿Zelle o Binance?</a></div>
+<div class="istep"><div class="inum">2</div><h4>Llena la planilla de inscripción</h4><p>Completa tus datos y adjunta el comprobante de pago. Si necesitas factura, indícalo ahí.</p>
+<a class="btn btn-gold iform" id="ins-form" href="#" target="_blank" rel="noopener">Abrir la planilla de inscripción →</a></div>
+<p class="inote">¿Dudas? Escríbenos por WhatsApp al +58 426 517 4398. Te confirmamos el cupo al verificar tu pago.</p>
+</div>
+</dialog>
+<script>
+const WA = "584265174398";
+const D = [
+{id:"trib", c:"#E9A23B", k:"Diplomado", name:"Gestión Tributaria 2027", sub:"El especialista tributario que la reforma 2027 necesita", icon:"§",tag:"Presencial · Certificado UCV", h:80, m:9, ucv:true, ct:630, fin:[["Inscripción",250],["Cuota 1 · antes del 3.er sábado",150],["Cuota 2 · antes del 5.º sábado",150],["Cuota 3 · antes del 7.º sábado",130]],
+pdf:"https://drive.google.com/file/d/1qPtI7WvmjCyY86Mxjn0voL9Y9PzHjM8N/view",
+nuevo:["Los cinco proyectos de reforma comparados con la ley vigente, RIF digital y nuevos umbrales de contribuyente especial","Facturación digital: plan de migración a la Providencia 00093 antes del 19 de abril","Conciliación fiscal y ajuste por inflación 2026: cierras tu declaración de ISLR mientras aprendes","IA y automatización tributaria con Excel y Power BI","Fiscalización y defensa del contribuyente, con simulacro ante un panel"],
+dia:["Calculas retenciones de IVA e ISLR y emites el nuevo comprobante sin errores","Cierras la declaración de ISLR con tu conciliación fiscal y tu ajuste por inflación","Revisas tu facturación y tus libros antes de que el SENIAT los cruce con el banco","Respondes una fiscalización con el expediente ordenado y sabes qué recurso usar"],
+mods:[["Nuevo mapa tributario 2027","Reformas en curso, COT y CIAT. RIF digital (Prov. SNAT/2026/00080) y nuevos umbrales de contribuyentes especiales (Prov. SNAT/2026/00099)."],["Facturación digital y deberes formales","Prov. SNAT/2026/00093: portal y app del SENIAT, imprentas digitales, máquinas fiscales opcionales, libros de compras y ventas."],["Conciliación fiscal de la renta y declaración de ISLR","Del resultado contable a la renta fiscal, partidas no deducibles, diferencias temporales, impuesto diferido y ejemplos del sector petrolero."],["Ajuste fiscal por inflación","Partidas monetarias y no monetarias, INPC 2026, patrimonio fiscal, reajuste regular y cierre del ISLR."],["IVA, retenciones e IGTF en economía multimoneda","Débitos y créditos, operaciones en divisas y tasa BCV, retenciones de IVA e ISLR, IGTF y Ley de Protección de Pensiones."],["Impuestos municipales y estadales","Actividades económicas, inmuebles, vehículos, publicidad y tasas. Ley de Armonización. Enfoque Gran Caracas."],["IA y automatización tributaria con Excel y Power BI","Power Query, plantillas automatizadas, tablero de cumplimiento con alertas de riesgo y uso responsable de asistentes de IA."],["Auditoría fiscal preventiva","Planificación, riesgos por tributo, pruebas de auditoría, cuantificación de contingencias e informe para la gerencia."],["Fiscalización, sanciones y defensa del contribuyente","Verificación y fiscalización, actas de reparo, sanciones, descargos y recursos. Simulacro ante un panel."]],
+sab:"23 ene al 20 mar", noc:["Martes y jueves","desde el 26 ene"]},
+{id:"fin", c:"#2EC4B6", k:"Diplomado", name:"Finanzas Estratégicas y Transformación Digital", sub:"El CFO que Venezuela necesita en 2027", icon:"%",tag:"Presencial · Certificado UCV", h:80, m:8, ct:610, fin:[["Inscripción",250],["Cuota 1 · antes del 3.er sábado",140],["Cuota 2 · antes del 5.º sábado",140],["Cuota 3 · antes del 7.º sábado",130]],
+pdf:"https://drive.google.com/file/d/1qs8yHNQ3MhJVnbHzdlm30zSeR9ty5Efe/view",
+nuevo:["Venezuela 2027: escenarios de petróleo, crecimiento, tipo de cambio, inflación y remonetización","Tesorería y flujo de caja multimoneda: liquidez en bolívares y divisas, riesgo cambiario e IGTF","Financiamiento: crédito bancario, Bolsa de Valores de Caracas, papeles comerciales y factoring","Fintech y activos digitales: pago móvil, billeteras, stablecoins y P2P","El CFO digital: automatización, Power BI e IA generativa aplicada a las finanzas"],
+dia:["Proyectas tu flujo de caja semanal en bolívares y divisas y anticipas faltantes","Fijas precios y márgenes que resisten la variación del tipo de cambio","Preparas un presupuesto que se ajusta cada mes sin rehacerlo desde cero","Presentas tu empresa al banco o a un inversionista con números sólidos"],
+mods:[["Venezuela 2027: escenarios económicos y planificación","Petróleo, crecimiento, tipo de cambio, inflación y remonetización. Planificación por escenarios y matriz de riesgos."],["Tesorería y flujo de caja multimoneda","Liquidez en Bs y divisas, riesgo cambiario, costos financieros, IGTF y políticas de cobranza y pagos."],["Presupuesto ágil y planificación financiera","Rolling forecast, presupuesto base cero, costeo y márgenes, punto de equilibrio y modelos financieros en Excel."],["Valoración de empresas y proyectos de inversión","Flujo de caja descontado, WACC con riesgo país, múltiplos, evaluación de proyectos, alianzas y due diligence."],["Financiamiento y mercado de capitales","Crédito bancario, Bolsa de Valores de Caracas, papeles comerciales, obligaciones, factoring, fondos e inversión extranjera."],["Fintech, pagos digitales y activos digitales","Pago móvil, billeteras, stablecoins y P2P: oportunidades, riesgos, control interno, implicaciones tributarias y ciberseguridad."],["El CFO digital: automatización e IA","Power Query, Power BI, automatización de procesos, IA generativa aplicada a finanzas, KPIs y cuadro de mando integral."],["Gobierno corporativo, cumplimiento y proyecto final","Gobierno corporativo, ESG, prevención LC/FT/FPADM y plan financiero estratégico 2027–2030 de una empresa real."]],
+sab:"23 ene al 13 mar", noc:["Martes y jueves","desde el 26 ene"]},
+{id:"ana", c:"#8B5CF6", k:"Diplomado", name:"Analítica de Negocios con Power BI, Excel e IA", sub:"De los datos a las decisiones, sin ser programador", icon:"◆",tag:"Presencial · Certificado UCV", h:96, m:8, ct:670, fin:[["Inscripción",250],["Cuota 1 · antes del 3.er sábado",160],["Cuota 2 · antes del 5.º sábado",160],["Cuota 3 · antes del 7.º sábado",150]],
+pdf:"https://drive.google.com/file/d/1lrYelsAX5RRW5vOniY8Q-5DWt42wCnNS/view",
+nuevo:["Power Query sin programar: extractos bancarios, libros de compras y ventas y la tasa BCV automática","DAX para finanzas: conversión de monedas, rentabilidad e indicadores clave","Tablero de cumplimiento: concilia banco, facturación y declaraciones antes que el SENIAT","Inteligencia artificial: pronósticos, detección de anomalías y preguntas en lenguaje natural","Proyecto integrador: un tablero gerencial presentado ante un panel"],
+dia:["Actualizas tus reportes con un clic, sin copiar y pegar en Excel","Tienes la tasa BCV del día aplicada en todos tus cálculos de forma automática","Detectas a tiempo diferencias entre banco, facturación y declaraciones","Presentas a la gerencia un tablero claro de ventas, cobranza y caja"],
+mods:[["Excel moderno para análisis","Tablas, funciones dinámicas (BUSCARX, FILTRAR, LET, LAMBDA) y tablas dinámicas."],["Power Query: ETL sin programar","Conexión y limpieza de extractos bancarios, libros de compra y venta, ERP y archivos múltiples. Tasa de cambio automatizada."],["Modelado de datos y SQL esencial","Modelo estrella, Power Pivot, relaciones, calendario y SQL básico para extraer datos de sistemas."],["DAX para finanzas","Medidas, contexto de filtro, inteligencia de tiempo, conversión de monedas, rentabilidad y KPIs."],["Visualización y storytelling en Power BI","Dashboards ejecutivos, buenas prácticas visuales, navegación, marcadores e informes móviles."],["Ciencia de datos en Excel y Power BI","Estadística aplicada, pronósticos, regresión y analítica predictiva de ventas y cobranza."],["IA, automatización y publicación","Preguntas en lenguaje natural, Power Automate, servicio Power BI, seguridad por filas y actualización programada."],["Proyecto integrador: tablero de control gerencial","Tablero financiero-tributario: ventas, flujo de caja, cuentas por cobrar y cumplimiento SENIAT, presentado ante un panel."]],
+sab:"23 ene al 13 mar", noc:["Lunes y miércoles","desde el 25 ene"]}
+];
+const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+// Diplomados
+document.getElementById("dgrid").innerHTML = D.map((d,i)=>`
+<article class="dcard reveal" id="d-${d.id}" style="--c:${d.c}">
+<div class="dmedia"><div class="dhero"><div class="dl">${String.fromCharCode(65+i)}</div><div class="di">${d.icon}</div><div class="dk">DIPLOMADO 2027</div><div class="dn">${esc(d.name)}</div><div class="dt">${d.tag}</div></div>
+<div class="dmeta"><div><b>${d.h} h</b><span>académicas</span></div><div><b>${d.m}</b><span>módulos</span></div><div><b>$${d.ct}</b><span>de contado</span></div></div>
+<div style="padding:22px 24px"><div style="font-weight:900;font-size:.78rem;letter-spacing:.14em;color:var(--muted)">EN TU DÍA A DÍA</div>
+<ul class="lst">${d.dia.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+</div>
+<div class="dbody">
+<div class="k">${d.k} · ${String.fromCharCode(65+i)}</div>
+<h3 class="h">${esc(d.name)}</h3>
+<div class="sub">${esc(d.sub)}</div>
+<div class="dtabs" role="tablist"><button class="on" data-t="n">Lo nuevo 2027</button><button data-t="m">Los ${d.m} módulos</button></div>
+<div class="dpane on" data-p="n"><ul class="lst">${d.nuevo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+<div class="dpane" data-p="m"><ol class="mods">${d.mods.map(m=>`<li><b>${esc(m[0])}</b>${esc(m[1])}</li>`).join("")}</ol></div>
+<div style="margin-top:18px;font-weight:700;color:#CBD5E1;font-size:.95rem">🗓️ Sábados: ${d.sab} · 🌙 ${d.noc[0]}: ${d.noc[1]}</div>
+<div class="dact">
+<a class="btn btn-c" href="${wa("Hola, quiero reservar mi cupo en el Diplomado en "+d.name+".")}" target="_blank" rel="noopener">Reservar mi cupo</a>
+<a class="btn btn-ghost" href="${d.pdf}" target="_blank" rel="noopener">⬇ Programa completo (PDF)</a>
+</div>
+</div>
+</article>`).join("");
+document.querySelectorAll(".dcard").forEach(card=>{
+card.querySelectorAll(".dtabs button").forEach(b=>b.addEventListener("click",()=>{
+card.querySelectorAll(".dtabs button").forEach(x=>x.classList.toggle("on",x===b));
+card.querySelectorAll(".dpane").forEach(p=>p.classList.toggle("on",p.dataset.p===b.dataset.t));
+}));
+});
+// Quiz
+document.querySelectorAll(".qbtn").forEach(b=>b.addEventListener("click",()=>{
+const d=D.find(x=>x.id===b.dataset.pick);
+document.getElementById("qname").textContent=d.name;
+const r=document.getElementById("qresult"); r.classList.remove("show"); void r.offsetWidth; r.classList.add("show");
+document.getElementById("qgo").onclick=e=>{e.preventDefault();
+document.querySelectorAll(".dcard").forEach(c=>c.classList.remove("hl"));
+const el=document.getElementById("d-"+d.id); el.classList.add("hl"); el.scrollIntoView({behavior:"smooth"});};
+}));
+// Horarios
+document.getElementById("pgrid").innerHTML=D.map((d,i)=>{const t=d.fin.reduce((a,x)=>a+x[1],0);return `
+<article class="pcard reveal" style="--c:${d.c}">
+<div class="pk">Diplomado ${String.fromCharCode(65+i)} · ${d.h} h</div>
+<h3>${esc(d.name)}</h3>
+<div class="pc"><div class="lb">Pago de contado</div><div class="big">$${d.ct}<small>USD</small></div><span class="save">Ahorras $${t-d.ct}</span></div>
+<div class="pc fin"><div class="lb">Financiamiento en 4 pagos</div>
+${d.fin.map(x=>`<div class="row"><span>${x[0]}</span><b>$${x[1]}</b></div>`).join("")}
+<div class="tot"><span>Total financiado</span><span>$${t}</span></div></div>
+<button class="btn btn-c" type="button" data-ins="${d.id}">Inscribirme</button>
+</article>`}).join("");
+// Ventana de inscripción (pago + planilla de cada diplomado)
+const FORMS={trib:"https://forms.gle/izACdYypkD3ejXpEA",ana:"https://forms.gle/XjnZyMmqekevHj3P8",fin:"https://forms.gle/JWUgPdZ2fUaiqDW88"};
+const insd=document.getElementById("insd");
+function openIns(d){
+document.getElementById("ins-t").textContent="Diplomado en "+d.name;
+document.getElementById("ins-m").textContent=d.h+" horas · "+d.m+" módulos · inicia el 23 de enero de 2027";
+document.getElementById("ins-amt").textContent="Transfiere el pago de contado ($"+d.ct+" USD) o la inscripción del financiamiento ($"+d.fin[0][1]+" USD), en bolívares a la tasa BCV del día, a nuestra cuenta:";
+document.getElementById("ins-alt").href=wa("Hola, quiero inscribirme en el Diplomado en "+d.name+" y prefiero pagar por Zelle o Binance. ¿Me envían los datos?");
+document.getElementById("ins-form").href=FORMS[d.id];
+const cp=document.getElementById("ins-copy");cp.textContent="Copiar";cp.classList.remove("ok");
+if(typeof insd.showModal==="function")insd.showModal();else insd.setAttribute("open","");}
+document.getElementById("pgrid").addEventListener("click",e=>{const b=e.target.closest("[data-ins]");if(!b)return;const d=D.find(x=>x.id===b.dataset.ins);if(d)openIns(d);});
+insd.addEventListener("click",e=>{if(e.target===insd||e.target.closest("[data-close]"))insd.close();});
+document.getElementById("ins-copy").addEventListener("click",async e=>{const n=document.getElementById("ins-acc").textContent.replace(/-/g,"");const b=e.currentTarget;
+try{await navigator.clipboard.writeText(n);}catch(_){const t=document.createElement("textarea");t.value=n;document.body.appendChild(t);t.select();try{document.execCommand("copy");}catch(__){}t.remove();}
+b.textContent="¡Copiado!";b.classList.add("ok");});
+const hb=document.getElementById("hbody");
+function renderH(mode){
+hb.innerHTML=D.map(d=>`<tr><td><span class="dot" style="background:${d.c}"></span><b>${esc(d.name)}</b></td><td>${d.h} h · ${d.m} módulos</td>
+<td>${mode==="sab"?"Sábados, 8:30 a. m. a 3:00 p. m.":d.noc[0]+", 5:30 a 8:30 p. m."}</td><td>${mode==="sab"?d.sab:d.noc[1]}</td></tr>`).join("");
+}
+renderH("sab");
+document.querySelectorAll(".switch button").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".switch button").forEach(x=>x.classList.toggle("on",x===b)); renderH(b.dataset.h);}));
+// FAQ
+const F=[
+["¿Los diplomados son presenciales o en línea?","Son presenciales, en Torre La Primera, piso 15, Campo Alegre, Chacao (Caracas). Puedes elegir sábados de 8:30 a. m. a 3:00 p. m. o noches entre semana de 5:30 a 8:30 p. m."],
+["¿Quién certifica los diplomados?","Los diplomados están certificados por la Universidad Central de Venezuela (UCV). Recibes tu certificado al cumplir la asistencia y aprobar el proyecto o caso integrador."],
+["¿Cuánto cuestan y cómo puedo pagar?","Gestión Tributaria: $630 de contado o $680 financiado. Finanzas Estratégicas: $610 de contado o $660 financiado. Analítica de Negocios: $670 de contado o $720 financiado. El financiamiento es una inscripción de $250 y tres cuotas, antes del 3.er, 5.º y 7.º sábado de clases. A todos se suman $50 de certificación UCV al finalizar. Puedes pagar por transferencia en bolívares a la tasa BCV del día, Zelle o Binance."],
+["¿Necesito saber de impuestos, finanzas o Power BI para empezar?","No necesitas ser experto. Cada diplomado parte de lo esencial y avanza a casos prácticos. Para Analítica basta con saber usar Excel a nivel básico."],
+["¿Qué pasa si se aprueba la reforma durante el diplomado?","Si algún proyecto de ley se publica en Gaceta Oficial mientras cursas, lo incorporamos al módulo correspondiente. Por eso nuestros programas se actualizan de forma continua."],
+["¿Puedo inscribir a varias personas de mi empresa?","Sí. Tenemos condiciones especiales para grupos corporativos y también dictamos los programas in-company. Escríbenos para cotizar."]
+];
+document.getElementById("faqlist").innerHTML=F.map(f=>`<div class="qa reveal"><button>${esc(f[0])}</button><div class="ans"><div>${esc(f[1])}</div></div></div>`).join("");
+document.querySelectorAll(".qa button").forEach(b=>b.addEventListener("click",()=>{
+const qa=b.parentElement, a=qa.querySelector(".ans"), open=qa.classList.toggle("open");
+a.style.maxHeight=open?a.scrollHeight+"px":0;}));
+// WhatsApp links
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener";});
+// Countdown (Caracas, UTC-4)
+const T=new Date("2027-01-23T08:30:00-04:00").getTime();
+function tick(){let s=Math.max(0,Math.floor((T-Date.now())/1000));
+const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+const p=n=>String(n).padStart(2,"0");
+document.getElementById("cd-d").textContent=d;document.getElementById("cd-h").textContent=p(h);
+document.getElementById("cd-m").textContent=p(m);document.getElementById("cd-s").textContent=p(s);}
+tick();setInterval(tick,1000);
+// Header + reveal
+const hdr=document.querySelector("header");
+const onScroll=()=>hdr.classList.toggle("solid",scrollY>30);onScroll();addEventListener("scroll",onScroll,{passive:true});
+document.querySelectorAll(".nav ul a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
