@@ -262,7 +262,7 @@ section{padding:70px 0}
 <li><a href="#facilitador">Facilitador</a></li>
 <li><a href="#faq">Preguntas</a></li>
 </ul>
-<a class="btn btn-gold" href="#" data-wa="Hola, quiero reservar mi cupo en los Diplomados 2027 de TributumXXI.">Reserva tu cupo</a>
+<a class="btn btn-gold" href="#inversion">Reserva tu cupo</a>
 <button class="burger" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </nav>
 </header>
@@ -474,9 +474,9 @@ section{padding:70px 0}
 <div class="blob" style="width:420px;height:420px;right:-100px;top:-120px;background:#fff;opacity:.35"></div>
 <div class="wrap rel">
 <h2 class="h">Los cupos son limitados.<br>Tu 2027 empieza el 23 de enero.</h2>
-<p>Escríbenos hoy, elige tu forma de pago y asegura tu puesto en la cohorte 2027.</p>
+<p>Elige tu diplomado, paga y llena la planilla para asegurar tu puesto en la cohorte 2027.</p>
 <div class="ctas">
-<a class="btn btn-dark" href="#" data-wa="Hola, quiero reservar mi cupo en los Diplomados 2027 de TributumXXI.">Reservar por WhatsApp →</a>
+<a class="btn btn-dark" href="#inversion">Reservar mi cupo →</a>
 <a class="btn btn-ghost" style="color:#0B1F3A;border-color:rgba(11,31,58,.35)" href="tel:+584122799659">Llamar: 0412-279 9659</a>
 </div>
 </div>
@@ -557,7 +557,7 @@ document.getElementById("dgrid").innerHTML = D.map((d,i)=>`
 <div class="dpane" data-p="m"><ol class="mods">${d.mods.map(m=>`<li><b>${esc(m[0])}</b>${esc(m[1])}</li>`).join("")}</ol></div>
 <div style="margin-top:18px;font-weight:700;color:#CBD5E1;font-size:.95rem">🗓️ Sábados: ${d.sab} · 🌙 ${d.noc[0]}: ${d.noc[1]}</div>
 <div class="dact">
-<a class="btn btn-c" href="${wa("Hola, quiero reservar mi cupo en el Diplomado en "+d.name+".")}" target="_blank" rel="noopener">Reservar mi cupo</a>
+<button class="btn btn-c" type="button" data-ins="${d.id}">Reservar mi cupo</button>
 <a class="btn btn-ghost" href="${d.pdf}" target="_blank" rel="noopener">⬇ Programa completo (PDF)</a>
 </div>
 </div>
@@ -599,7 +599,7 @@ document.getElementById("ins-alt").href=wa("Hola, quiero inscribirme en el Diplo
 document.getElementById("ins-form").href=FORMS[d.id];
 const cp=document.getElementById("ins-copy");cp.textContent="Copiar";cp.classList.remove("ok");
 if(typeof insd.showModal==="function")insd.showModal();else insd.setAttribute("open","");}
-document.getElementById("pgrid").addEventListener("click",e=>{const b=e.target.closest("[data-ins]");if(!b)return;const d=D.find(x=>x.id===b.dataset.ins);if(d)openIns(d);});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ins]");if(!b)return;const d=D.find(x=>x.id===b.dataset.ins);if(d)openIns(d);});
 insd.addEventListener("click",e=>{if(e.target===insd||e.target.closest("[data-close]"))insd.close();});
 document.getElementById("ins-copy").addEventListener("click",async e=>{const n=document.getElementById("ins-acc").textContent.replace(/-/g,"");const b=e.currentTarget;
 try{await navigator.clipboard.writeText(n);}catch(_){const t=document.createElement("textarea");t.value=n;document.body.appendChild(t);t.select();try{document.execCommand("copy");}catch(__){}t.remove();}
