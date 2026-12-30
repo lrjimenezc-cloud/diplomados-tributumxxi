@@ -246,6 +246,18 @@ section{padding:70px 0}
 .insd .ialt:hover{border-color:var(--wa)}
 .insd .ialt svg{width:20px;height:20px}
 .insd .iform{width:100%;margin-top:12px}
+.insd .iplans{display:grid;grid-template-columns:1fr;gap:10px;margin:10px 0 12px}
+@media(min-width:520px){.insd .iplans{grid-template-columns:1fr 1.25fr}}
+.insd .iplan{border:1.5px solid #E2E8F0;border-radius:14px;padding:14px;background:#fff}
+.insd .iplan.ct{border-color:var(--gold);background:#FFFBEB;align-self:start}
+.insd .iplan .pl{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#64748B}
+.insd .iplan .pv{font-size:1.7rem;font-weight:900;color:var(--ink);line-height:1.1;margin:4px 0 2px}
+.insd .iplan .pv span{font-size:.85rem;font-weight:700;color:#64748B}
+.insd .iplan .ps{font-size:.82rem;color:#475569}
+.insd .iplan ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:5px}
+.insd .iplan li{display:flex;justify-content:space-between;gap:10px;font-size:.84rem;color:#334155;border-top:1px dashed #E2E8F0;padding-top:5px}
+.insd .iplan li b{color:var(--ink);white-space:nowrap}
+.insd .iplan li.hoy{font-weight:800;color:var(--ink)}
 .insd .inote{font-size:.82rem;color:#64748B;text-align:center}
 </style>
 </head>
@@ -505,7 +517,7 @@ section{padding:70px 0}
 <dialog class="insd" id="insd" aria-labelledby="ins-t">
 <div class="ihead"><small>Inscripción en 2 pasos</small><h3 id="ins-t">Diplomado</h3><div class="imeta" id="ins-m"></div><button class="ix" type="button" data-close aria-label="Cerrar">×</button></div>
 <div class="ibody">
-<div class="istep"><div class="inum">1</div><h4>Realiza el pago</h4><p id="ins-amt">Transfiere el monto a nuestra cuenta:</p>
+<div class="istep"><div class="inum">1</div><h4>Realiza el pago</h4><div class="iplans" id="ins-plans"></div><p id="ins-amt">Transfiere el monto a nuestra cuenta:</p>
 <div class="ibank"><div class="bn">Banco Mercantil · Cuenta corriente</div>
 <div class="iacc" id="ins-acc">0105-0652-2516-5204-2326</div><br>
 <button class="icopy" type="button" id="ins-copy">Copiar</button>
@@ -594,7 +606,9 @@ const insd=document.getElementById("insd");
 function openIns(d){
 document.getElementById("ins-t").textContent="Diplomado en "+d.name;
 document.getElementById("ins-m").textContent=d.h+" horas · "+d.m+" módulos · inicia el 23 de enero de 2027";
-document.getElementById("ins-amt").textContent="Transfiere el pago de contado ($"+d.ct+" USD) o la inscripción del financiamiento ($"+d.fin[0][1]+" USD), en bolívares a la tasa BCV del día, a nuestra cuenta:";
+const tf=d.fin.reduce((a,x)=>a+x[1],0);
+document.getElementById("ins-plans").innerHTML=`<div class="iplan ct"><div class="pl">De contado</div><div class="pv">$${d.ct} <span>USD</span></div><div class="ps">Un solo pago · ahorras $${tf-d.ct}</div></div><div class="iplan"><div class="pl">Financiado</div><div class="pv">$${tf} <span>USD total</span></div><ul>${d.fin.map((x,i)=>`<li${i?"":" class=\"hoy\""}><span>${esc(x[0])}${i?"":" · al inscribirte"}</span><b>$${x[1]}</b></li>`).join("")}</ul></div>`;
+document.getElementById("ins-amt").textContent="Transfiere el pago de contado ($"+d.ct+") o, si eliges financiamiento, la inscripción ($"+d.fin[0][1]+"), en bolívares a la tasa BCV del día, a nuestra cuenta:";
 document.getElementById("ins-alt").href=wa("Hola, quiero inscribirme en el Diplomado en "+d.name+" y prefiero pagar por Zelle o Binance. ¿Me envían los datos?");
 document.getElementById("ins-form").href=FORMS[d.id];
 const cp=document.getElementById("ins-copy");cp.textContent="Copiar";cp.classList.remove("ok");
